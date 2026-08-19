@@ -1,0 +1,16 @@
+# Host matrix
+
+`crewai-ager` is one plugin, five install surfaces. Skills live once under `skills/`.
+
+| Host | Manifest | Install |
+| --- | --- | --- |
+| Agent Plugins 1.0 | `plugin.json` | any host that reads agent-plugins.org |
+| Claude Code | `.claude-plugin/plugin.json` + `marketplace.json` | `claude plugin marketplace add SpillwaveSolutions/crewai-ager` |
+| Grok Build | `.grok-plugin/marketplace.json` (Claude layout is zero-config) | drop into workspace / Claude marketplace |
+| Codex | `.codex-plugin/plugin.json` | `codex plugin marketplace add SpillwaveSolutions/crewai-ager` |
+| Cursor | `.cursor-plugin/plugin.json` + `.cursor/rules/` | `/plugin install crewai-ager` |
+
+Command on Claude/Grok: `/ager-to-crewai`
+Command on Codex: `$ager-to-crewai`
+
+Depends on `okf-agent-graph` for author/validate. This plugin only compiles.

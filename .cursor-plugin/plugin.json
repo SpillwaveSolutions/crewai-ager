@@ -1,0 +1,25 @@
+{
+  "name": "crewai-ager",
+  "version": "0.1.0",
+  "description": "Translate a validated AGER/OKF AgentGraph into a CrewAI hierarchical Crew (manager_agent, max_iter, tasks).",
+  "author": {
+    "name": "Rick Hightower"
+  },
+  "homepage": "https://github.com/SpillwaveSolutions/crewai-ager",
+  "repository": "https://github.com/SpillwaveSolutions/crewai-ager",
+  "license": "MIT",
+  "keywords": [
+    "ager",
+    "okf",
+    "crewai",
+    "translator",
+    "claude-code",
+    "grok-build",
+    "codex",
+    "cursor",
+    "agent-plugins"
+  ],
+  "skills": "skills/",
+  "rules": ".cursor/rules/",
+  "commands": "commands/"
+}

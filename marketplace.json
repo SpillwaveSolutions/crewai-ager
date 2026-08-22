@@ -10,7 +10,7 @@
       "name": "crewai-ager",
       "source": "./",
       "description": "Translate a validated AGER/OKF AgentGraph into a CrewAI hierarchical Crew (manager_agent, max_iter, tasks).",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }

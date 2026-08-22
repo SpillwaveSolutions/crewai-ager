@@ -11,7 +11,7 @@
       "name": "crewai-ager",
       "source": "./",
       "description": "Translate a validated AGER/OKF AgentGraph into a CrewAI hierarchical Crew (manager_agent, max_iter, tasks).",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Rick Hightower"
       },
@@ -27,7 +27,9 @@
         "grok-build",
         "codex",
         "cursor",
-        "agent-plugins"
+        "agent-plugins",
+        "worklog",
+        "wiki-ticket-sdd"
       ],
       "category": "productivity"
     }

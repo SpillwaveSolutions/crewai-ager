@@ -1,13 +1,13 @@
 {
   "name": "crewai-ager-marketplace",
   "description": "Translate a validated AGER/OKF AgentGraph into a CrewAI hierarchical Crew (manager_agent, max_iter, tasks). Grok Build loads the Claude layout with zero config.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "plugins": [
     {
       "name": "crewai-ager",
       "source": ".",
       "description": "Translate a validated AGER/OKF AgentGraph into a CrewAI hierarchical Crew (manager_agent, max_iter, tasks).",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "compatibility": {
         "claude_plugin": true,
         "zero_config": true
